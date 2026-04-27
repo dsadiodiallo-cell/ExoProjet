@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h2 class="hero-title">Bienvenue sur mon Portfolio</h2>
+            <p class="hero-subtitle">Je suis développeur web passionné</p>
+            <a href="#projets" class="btn">Découvrir mes projets</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h2 class="section-title">À Propos</h2>
+            <p class="about-text">
+                Je suis un développeur web créatif avec une passion pour la création d'applications web modernes et performantes. 
+                J'utilise les dernières technologies pour construire des solutions innovantes.
+            </p>
+            <div class="skills">
+                <div class="skill-item">
+                    <h3>HTML/CSS</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-item">
+                    <h3>Responsive Design</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Projet 1</h3>
+                    <p>Description de votre premier projet</p>
+                    <a href="#" class="btn-small">Voir plus</a>
+                </div>
+                <div class="project-card">
+                    <h3>Projet 2</h3>
+                    <p>Description de votre deuxième projet</p>
+                    <a href="#" class="btn-small">Voir plus</a>
+                </div>
+                <div class="project-card">
+                    <h3>Projet 3</h3>
+                    <p>Description de votre troisième projet</p>
+                    <a href="#" class="btn-small">Voir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea placeholder="Votre message" rows="5" required></textarea>
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Mon Portfolio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
